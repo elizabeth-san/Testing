@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Costo Gasolina</string>
+    <string name="calcular_monto">Calcular monto total</string>
+    <string name="ingresa_gasolina">Precio por litro</string>
+    <string name="litros">Cantidad de litros</string>
+    <string name="propina">Propina</string>
+    <string name="monto_total">Monto total: %1$s</string>
+</resources>
